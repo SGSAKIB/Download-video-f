@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: exporthub-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm i
+    startCommand: node server.mjs
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /health
